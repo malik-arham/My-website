@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Stars Academy - Excellence in Education for Classes 9-12</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-star"></i>
+                    <span>Creative Stars Academy</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#classes" class="nav-link">Classes</a></li>
+                    <li class="nav-item"><a href="#subjects" class="nav-link">Subjects</a></li>
+                    <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <div class="stars"></div>
+                <div class="stars2"></div>
+                <div class="stars3"></div>
+            </div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Welcome to</span><br>
+                        Creative Stars Academy
+                    </h1>
+                    <p class="hero-subtitle">Where Excellence Meets Innovation</p>
+                    <p class="hero-description">
+                        Empowering students from Class 9 to 12 with cutting-edge education, 
+                        personalized learning, and a pathway to academic brilliance.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#classes" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i>
+                            Explore Classes
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-phone"></i>
+                            Get Started
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3>15,000+</h3>
+                            <p>Students</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>98%</h3>
+                            <p>Success Rate</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100+</h3>
+                            <p>Expert Teachers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-card">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Classes Section -->
+        <section id="classes" class="classes">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Choose Your Class</h2>
+                    <p class="section-subtitle">Structured learning paths for academic excellence</p>
+                </div>
+                <div class="classes-grid">
+                    <div class="class-card" data-class="9">
+                        <div class="class-header">
+                            <div class="class-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <div class="class-grade">
+                                <span>Class</span>
+                                <h3>9</h3>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <p>Build strong foundations with comprehensive curriculum</p>
+                            <ul class="class-features">
+                                <li><i class="fas fa-check-circle"></i> Mathematics</li>
+                                <li><i class="fas fa-check-circle"></i> Science</li>
+                                <li><i class="fas fa-check-circle"></i> English</li>
+                                <li><i class="fas fa-check-circle"></i> Social Studies</li>
+                            </ul>
+                            <button class="btn-class" onclick="exploreClass(9)">Explore Class 9</button>
+                        </div>
+                    </div>
+
+                    <div class="class-card" data-class="10">
+                        <div class="class-header">
+                            <div class="class-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="class-grade">
+                                <span>Class</span>
+                                <h3>10</h3>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <p>Board exam preparation with focused learning</p>
+                            <ul class="class-features">
+                                <li><i class="fas fa-check-circle"></i> Board Preparation</li>
+                                <li><i class="fas fa-check-circle"></i> Mock Tests</li>
+                                <li><i class="fas fa-check-circle"></i> Study Materials</li>
+                                <li><i class="fas fa-check-circle"></i> Expert Guidance</li>
+                            </ul>
+                            <button class="btn-class" onclick="exploreClass(10)">Explore Class 10</button>
+                        </div>
+                    </div>
+
+                    <div class="class-card" data-class="11">
+                        <div class="class-header">
+                            <div class="class-icon">
+                                <i class="fas fa-microscope"></i>
+                            </div>
+                            <div class="class-grade">
+                                <span>Class</span>
+                                <h3>11</h3>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <p>Advanced concepts and stream specialization</p>
+                            <ul class="class-features">
+                                <li><i class="fas fa-check-circle"></i> Science Stream</li>
+                                <li><i class="fas fa-check-circle"></i> Commerce Stream</li>
+                                <li><i class="fas fa-check-circle"></i> Arts Stream</li>
+                                <li><i class="fas fa-check-circle"></i> Career Guidance</li>
+                            </ul>
+                            <button class="btn-class" onclick="exploreClass(11)">Explore Class 11</button>
+                        </div>
+                    </div>
+
+                    <div class="class-card" data-class="12">
+                        <div class="class-header">
+                            <div class="class-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div class="class-grade">
+                                <span>Class</span>
+                                <h3>12</h3>
+                            </div>
+                        </div>
+                        <div class="class-content">
+                            <p>Final preparation for competitive exams</p>
+                            <ul class="class-features">
+                                <li><i class="fas fa-check-circle"></i> Board Exams</li>
+                                <li><i class="fas fa-check-circle"></i> JEE/NEET Prep</li>
+                                <li><i class="fas fa-check-circle"></i> Mock Interviews</li>
+                                <li><i class="fas fa-check-circle"></i> College Guidance</li>
+                            </ul>
+                            <button class="btn-class" onclick="exploreClass(12)">Explore Class 12</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subjects Section -->
+        <section id="subjects" class="subjects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Subjects</h2>
+                    <p class="section-subtitle">Comprehensive coverage of all essential subjects</p>
+                </div>
+                <div class="subjects-grid">
+                    <div class="subject-card">
+                        <div class="subject-icon math">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Mathematics</h3>
+                        <p>Algebra, Geometry, Trigonometry, Calculus</p>
+                        <div class="subject-level">
+                            <span class="level">Class 9-12</span>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-icon science">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3>Science</h3>
+                        <p>Physics, Chemistry, Biology, Environmental Science</p>
+                        <div class="subject-level">
+                            <span class="level">Class 9-12</span>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-icon english">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>English</h3>
+                        <p>Grammar, Literature, Writing, Communication</p>
+                        <div class="subject-level">
+                            <span class="level">Class 9-12</span>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-icon social">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Social Studies</h3>
+                        <p>History, Geography, Civics, Economics</p>
+                        <div class="subject-level">
+                            <span class="level">Class 9-12</span>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-icon computer">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Computer Science</h3>
+                        <p>Programming, Web Development, Data Science</p>
+                        <div class="subject-level">
+                            <span class="level">Class 11-12</span>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-icon languages">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <h3>Languages</h3>
+                        <p>Hindi, Sanskrit, French, Regional Languages</p>
+                        <div class="subject-level">
+                            <span class="level">Class 9-12</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Why Choose Creative Stars Academy?</h2>
+                    <p class="section-subtitle">Experience education that transforms lives</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3>Expert Faculty</h3>
+                        <p>Learn from experienced educators with proven track records</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Digital Learning</h3>
+                        <p>Access interactive lessons and study materials anytime, anywhere</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Progress Tracking</h3>
+                        <p>Monitor your academic growth with detailed analytics</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Small Batch Size</h3>
+                        <p>Personalized attention with optimal student-teacher ratio</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Results</h3>
+                        <p>Consistent excellent results in board and competitive exams</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>24/7 Support</h3>
+                        <p>Round-the-clock doubt resolution and academic guidance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">About Creative Stars Academy</h2>
+                        <p>
+                            Creative Stars Academy is a premier educational institution dedicated to nurturing 
+                            young minds and shaping future leaders. With over a decade of excellence in education, 
+                            we have established ourselves as a beacon of academic brilliance.
+                        </p>
+                        <p>
+                            Our innovative teaching methodologies, combined with state-of-the-art infrastructure 
+                            and a team of passionate educators, create an environment where students don't just 
+                            learn – they thrive, innovate, and excel.
+                        </p>
+                        <div class="about-stats">
+                            <div class="about-stat">
+                                <h3>15+</h3>
+                                <p>Years of Excellence</p>
+                            </div>
+                            <div class="about-stat">
+                                <h3>50+</h3>
+                                <p>Awards Won</p>
+                            </div>
+                            <div class="about-stat">
+                                <h3>100%</h3>
+                                <p>Parent Satisfaction</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-card">
+                            <i class="fas fa-university"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Start your journey to academic excellence</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Visit Us</h3>
+                                <p>123 Education Boulevard, Knowledge City, 12345</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Call Us</h3>
+                                <p>+1 234 567 8900</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email Us</h3>
+                                <p>info@creativestarsacademy.com</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="class" name="class" required>
+                                <option value="">Select Class</option>
+                                <option value="9">Class 9</option>
+                                <option value="10">Class 10</option>
+                                <option value="11">Class 11</option>
+                                <option value="12">Class 12</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-star"></i>
+                        <span>Creative Stars Academy</span>
+                    </div>
+                    <p>Illuminating paths to academic excellence and future success.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#subjects">Subjects</a></li>
+                        <li><a href="#features">Features</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Study Materials</a></li>
+                        <li><a href="#">Practice Tests</a></li>
+                        <li><a href="#">Video Lessons</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for updates and educational resources</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Creative Stars Academy. All rights reserved. | 
+                    <a href="#">Privacy Policy</a> | 
+                    <a href="#">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
